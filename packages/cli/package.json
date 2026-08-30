@@ -1,0 +1,17 @@
+{
+  "name": "@aegisflow/cli",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "bin": { "aegisflow": "dist/index.js" },
+  "scripts": { "build": "tsc", "dev": "tsx src/index.ts", "typecheck": "tsc --noEmit" },
+  "dependencies": {
+    "@aegisflow/shared": "*",
+    "commander": "^12.0.0",
+    "chalk": "^4.1.2",
+    "ora": "^5.4.1",
+    "cli-table3": "^0.6.3",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": { "@types/node": "^20.11.0", "typescript": "^5.3.3" },
+  "license": "MIT"
+}
